@@ -1,0 +1,112 @@
+.classes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.class-card {
+    background: #eeeeee;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    min-height: 0;
+    height: auto;
+    box-sizing: border-box;
+}
+
+.class-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+}
+
+.class-card h2 {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.class-card p {
+    font-size: 17px;
+}
+
+.intro {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 40px auto;
+    max-width: 900px;
+}
+
+.intro h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.intro img {
+    width: 60%;
+    max-width: 450px;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+body {
+    background: linear-gradient(180deg, #07111f, #10243a, #050b14);
+    background-attachment: fixed;
+    color: white;
+    overflow-x: hidden;
+}
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 200%;
+    pointer-events: none;
+    z-index: 999;
+    background-image:
+        radial-gradient(3px 3px at 20% 30%, white 50%, transparent),
+        radial-gradient(2px 2px at 70% 60%, white 50%, transparent),
+        radial-gradient(3px 3px at 40% 80%, white 50%, transparent),
+        radial-gradient(2px 2px at 90% 20%, white 50%, transparent),
+        radial-gradient(2px 2px at 10% 70%, white 50%, transparent);
+    background-size: 250px 250px;
+    animation: snowfall 12s linear infinite;
+}
+
+body::after {
+    background-size: 170px 170px;
+    opacity: 0.5;
+    animation-duration: 8s;
+    animation-delay: -4s;
+}
+
+@keyframes snowfall {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(50%);
+    }
+}
+
+.class-card h2 {
+    color: black;
+}
+
+.class-card p {
+    color: black;
+}
